@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cuspides | Alpinismo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,300..900&family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="cursor-follower" aria-hidden="true"></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Cuspides inicio">
+        <img src="assets/images/LOGO.png" alt="Cuspides" />
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" data-nav>
+        <a class="active" href="#home">Home</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#contacto">Contacto</a>
+        <a class="search-link" href="#cursos" aria-label="Buscar cursos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16.5 16.5 4 4"></path></svg>
+        </a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <img class="hero-bg" src="assets/images/HERO.png" alt="" aria-hidden="true" />
+        <img class="hero-foreground" src="assets/images/HERO2.png" alt="" aria-hidden="true" data-hero-foreground />
+        <div class="hero-content">
+          <div class="hero-title-layer" data-hero-title>
+            <p>Explorá con</p>
+            <h1>CÚSPIDES</h1>
+          </div>
+          <a class="outline-btn" href="#cursos">Ver cursos</a>
+        </div>
+      </section>
+
+      <section class="benefits section-pad">
+        <div class="section-heading compact" data-animate>
+          <h2>Beneficios del alpinismo</h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit" data-animate>
+            <img src="assets/images/icono1.png" alt="" aria-hidden="true" />
+            <h3>Resistencia<br />fisica</h3>
+          </article>
+          <article class="benefit" data-animate>
+            <img src="assets/images/icono2.png" alt="" aria-hidden="true" />
+            <h3>Disciplina y<br />perseverancia</h3>
+          </article>
+          <article class="benefit" data-animate>
+            <img src="assets/images/icono3.png" alt="" aria-hidden="true" />
+            <h3>Mejor<br />concentracion</h3>
+          </article>
+          <article class="benefit" data-animate>
+            <img src="assets/images/icono4.png" alt="" aria-hidden="true" />
+            <h3>Conecta con<br />la naturaleza</h3>
+          </article>
+          <article class="benefit" data-animate>
+            <img src="assets/images/icono5.png" alt="" aria-hidden="true" />
+            <h3>Superacion<br />personal</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="nosotros">
+        <div class="about-copy animate-left" data-animate>
+          <p class="eyebrow">Sobre nosotros</p>
+          <h2><span>La montaña no perdona</span><span>la improvisación</span></h2>
+          <p>Las cumbres no distinguen entre talento y experiencia, solo responden a la preparacion.</p>
+          <p>Cuspides nacio bajo una conviccion simple: los desafios extraordinarios exigen una preparacion extraordinaria. Durante meses entrenamos cuerpo y mente para desarrollar resistencia, disciplina, control emocional y capacidad de adaptacion.</p>
+          <a class="outline-btn" href="#equipo">Leer mas</a>
+        </div>
+        <div class="about-media animate-right" data-animate>
+          <img class="photo-stack back" src="assets/images/escalando2.jpg" alt="Cordada avanzando sobre nieve" />
+          <img class="photo-stack front" src="assets/images/escalando1.jpg" alt="Alpinistas subiendo una pared rocosa nevada" />
+        </div>
+      </section>
+
+      <section class="team section-pad" id="equipo">
+        <div class="team-copy animate-left" data-animate>
+          <h2>Nuestro equipo</h2>
+          <p>En Cuspides reunimos entrenadores, guias de montana y especialistas que trabajan de manera coordinada para llevar a cada integrante mas alla de sus limites habituales.</p>
+          <p>Cada entrenamiento, cada evaluacion y cada desafio tiene un proposito: desarrollar la fortaleza fisica y mental necesaria para enfrentar condiciones reales de montana.</p>
+          <div class="stats">
+            <div><strong data-count="50">0</strong><span>Miembros<br />del equipo</span></div>
+            <div><strong data-count="142">0</strong><span>Ingresantes<br />por ano</span></div>
+            <div><strong data-count="10">0</strong><span>Anos en<br />el rubro</span></div>
+          </div>
+        </div>
+        <div class="coach-list animate-right" data-animate>
+          <div class="coach-viewport">
+            <div class="coach-track" data-coach-track>
+              <div class="coach-slide">
+                <article class="coach-card">
+                  <img src="assets/images/bianca.jpg" alt="Bianca Ruiz escalando hielo" />
+                  <div>
+                    <h3>Bianca Ruiz</h3>
+                    <p>Directora de Preparacion Fisica</p>
+                  </div>
+                </article>
+                <article class="coach-card">
+                  <img src="assets/images/agustin.jpg" alt="Agustin Scattolin escalando en la montana" />
+                  <div>
+                    <h3>Agustin Scattolin</h3>
+                    <p>Guia de Alta Montana</p>
+                  </div>
+                </article>
+              </div>
+              <div class="coach-slide">
+                <article class="coach-card">
+                  <img src="assets/images/escalando1.jpg" alt="Camila Torres en una pared nevada" />
+                  <div>
+                    <h3>Camila Torres</h3>
+                    <p>Entrenadora de Resistencia</p>
+                  </div>
+                </article>
+                <article class="coach-card">
+                  <img src="assets/images/escalando2.jpg" alt="Nicolas Vega avanzando sobre nieve" />
+                  <div>
+                    <h3>Nicolas Vega</h3>
+                    <p>Instructor de Tecnica Alpina</p>
+                  </div>
+                </article>
+              </div>
+              <div class="coach-slide">
+                <article class="coach-card">
+                  <img src="assets/images/base.jpg" alt="Martina Silva en entorno de montana" />
+                  <div>
+                    <h3>Martina Silva</h3>
+                    <p>Preparadora Mental</p>
+                  </div>
+                </article>
+                <article class="coach-card">
+                  <img src="assets/images/ascenso.jpg" alt="Tomas Herrera en ascenso nevado" />
+                  <div>
+                    <h3>Tomas Herrera</h3>
+                    <p>Guia de Expediciones</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <div class="dots" aria-label="Instructores">
+            <button class="on" type="button" aria-label="Ver instructores 1" data-coach-dot></button>
+            <button type="button" aria-label="Ver instructores 2" data-coach-dot></button>
+            <button type="button" aria-label="Ver instructores 3" data-coach-dot></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <img src="assets/images/atencion.jpg" alt="" aria-hidden="true" data-cta-image />
+        <div class="cta-content" data-animate>
+          <h2>Demostrá de qué estás hecho</h2>
+          <p>La montaña te está esperando, ¿vos estás listo?</p>
+          <a class="outline-btn dark" href="#cursos">Ver cursos</a>
+        </div>
+      </section>
+
+      <section class="courses section-pad" id="cursos">
+        <div class="section-heading" data-animate>
+          <h2>Nuestros cursos</h2>
+          <p>Tres programas disenados para transformar preparacion, disciplina y rendimiento en capacidad real de ascenso.</p>
+        </div>
+        <div class="course-grid">
+          <article class="course-card" data-animate>
+            <img src="assets/images/base.jpg" alt="Montana nevada con equipo de escalada" />
+            <div>
+              <h3>Programa Base</h3>
+              <strong>Duracion: 6 semanas</strong>
+              <p>Aprende a gestionar la incertidumbre, afrontar situaciones exigentes y sostener el rendimiento incluso cuando las condiciones no son favorables.</p>
+            </div>
+          </article>
+          <article class="course-card" data-animate>
+            <img src="assets/images/ascenso.jpg" alt="Alpinista caminando sobre nieve" />
+            <div>
+              <h3>Programa Ascenso</h3>
+              <strong>Duracion: 8 semanas</strong>
+              <p>Desarrolla condicion fisica, resistencia y habitos que sostendran en cada etapa del proceso.</p>
+            </div>
+          </article>
+          <article class="course-card" data-animate>
+            <img src="assets/images/cúspide.jpg" alt="Dos personas cruzando una ladera nevada" />
+            <div>
+              <h3>Programa Cuspide</h3>
+              <strong>Duracion: 10 semanas</strong>
+              <p>En la etapa final incorporas conocimientos tecnicos y estrategias que te permitiran desenvolverte con seguridad en la montana.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="testimonials section-pad" id="testimonios">
+        <div class="section-heading" data-animate>
+          <h2>Testimonios</h2>
+          <p>Conoce las experiencias de quienes llevaron su preparacion al siguiente nivel.</p>
+        </div>
+        <div class="testimonial-carousel" data-animate>
+          <div class="testimonial-viewport">
+            <div class="testimonial-track" data-testimonial-track>
+              <div class="testimonial-slide">
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Caterina Loyato</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>Llegue buscando mejorar mi resistencia y termine descubriendo una fortaleza fisica y mental que desconocia por completo.</p>
+                </article>
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Lucas Munoz</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>La preparacion fue exigente, pero cuando enfrente la montana entendi por que cada entrenamiento era necesario.</p>
+                </article>
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Jazmin Vizcarra</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>Aprendi a controlar el cansancio, mantener la concentracion y confiar en mi preparacion en los momentos mas dificiles.</p>
+                </article>
+              </div>
+              <div class="testimonial-slide">
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Valentina Rojas</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>El programa me ayudo a ordenar mi entrenamiento y llegar a cada salida con mucha mas seguridad.</p>
+                </article>
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Mateo Ferrer</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>Aprendi a dosificar energia, leer mejor el terreno y sostener la calma cuando el ascenso se pone dificil.</p>
+                </article>
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Sofia Marin</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>La preparacion fue intensa, pero cada clase tuvo sentido cuando empece a notar cambios reales en mi rendimiento.</p>
+                </article>
+              </div>
+              <div class="testimonial-slide">
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Bruno Salas</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>El acompanamiento del equipo hizo que pudiera superar limites que antes me parecian imposibles.</p>
+                </article>
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Milagros Peña</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>Gane confianza, tecnica y una rutina mucho mas constante para entrenar con objetivos claros.</p>
+                </article>
+                <article class="testimonial">
+                  <div class="person"><span></span><div><h3>Ignacio Vidal</h3><p>★★★★★</p></div><b>“</b></div>
+                  <p>Me llevo una forma distinta de prepararme: mas consciente, mas disciplinada y mucho mas conectada con la montana.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+          <div class="dots centered" aria-label="Testimonios">
+            <button class="on" type="button" aria-label="Ver testimonios 1" data-testimonial-dot></button>
+            <button type="button" aria-label="Ver testimonios 2" data-testimonial-dot></button>
+            <button type="button" aria-label="Ver testimonios 3" data-testimonial-dot></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacto">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <h2>Cuspide</h2>
+          <p>FADU UBA<br />Bellucia 2, 2026<br />Telefono: +11 3000 1234<br />Email: cuspide@gmail.com</p>
+          <div class="socials" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+        <nav class="footer-links" aria-label="Enlaces del footer">
+          <div><a href="#home">Home</a><a href="#nosotros">Sobre nosotros</a><a href="#cursos">Servicios</a><a href="#">Terminos y condiciones</a><a href="#">Politica de privacidad</a></div>
+          <div><a href="#home">Home</a><a href="#nosotros">Sobre nosotros</a><a href="#cursos">Servicios</a><a href="#">Terminos y condiciones</a><a href="#">Politica de privacidad</a></div>
+          <div><a href="#home">Home</a><a href="#nosotros">Sobre nosotros</a><a href="#cursos">Servicios</a><a href="#">Terminos y condiciones</a><a href="#">Politica de privacidad</a></div>
+          <div><a href="#home">Home</a><a href="#nosotros">Sobre nosotros</a><a href="#cursos">Servicios</a><a href="#">Terminos y condiciones</a><a href="#">Politica de privacidad</a></div>
+        </nav>
+      </div>
+      <p class="copyright">Copyright Cuspides todos los derechos reservados<br />Disenado por Bianca Ruiz Ibarra</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
